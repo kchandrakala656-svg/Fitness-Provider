@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Agent Fitness Advisor</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #1a1a1a;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(135deg, #4776e6, #ff8f4a);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            font-size: 18px;
+        }
+
+        .hero button {
+            background: white;
+            color: black;
+            padding: 14px 32px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s ease-in-out;
+        }
+
+        .hero button:hover {
+            transform: scale(1.05);
+            background: #f1f1f1;
+        }
+
+        /* Agents Section */
+        .agents-section {
+            padding: 70px 40px;
+            text-align: center;
+        }
+
+        .agents-section h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .agents-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .agent-card {
+            background: white;
+            width: 300px;
+            padding: 30px 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .agent-card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .agent-card p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* Steps Section */
+        .steps-section {
+            padding: 60px 25px;
+            background: #eef2f5;
+            text-align: center;
+        }
+
+        .steps-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .step {
+            width: 180px;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: #0d1b2a;
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+        }
+
+        .step p {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .cta-section h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            font-size: 17px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .cta-section button {
+            background: #0d1b2a;
+            color: white;
+            padding: 14px 35px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s ease-in-out;
+        }
+
+        .cta-section button:hover {
+            transform: scale(1.05);
+            background: #13294b;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Multi-Agent Fitness Advisor</h1>
+        <p>Get personalized workout plans powered by three intelligent agents working together to create your perfect fitness routine</p>
+        <h1>Start Your Journey</h1>
+    </div>
+
+    <!-- AGENTS SECTION -->
+    <section class="agents-section">
+        <h2>Meet Your Fitness Agents</h2>
+
+        <div class="agents-container">
+
+            <div class="agent-card">
+                <h3>Warm-up Agent</h3>
+                <p>Prepares your body with dynamic stretches and light cardio to prevent injuries and optimize performance.</p>
+            </div>
+
+            <div class="agent-card">
+                <h3>Exercise Agent</h3>
+                <p>Designs targeted workouts based on your goal with proper sets, reps, and intensity levels.</p>
+            </div>
+
+            <div class="agent-card">
+                <h3>Cooldown Agent</h3>
+                <p>Guides you through recovery with stretches and breathing exercises to reduce soreness.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- STEPS SECTION -->
+    <section class="steps-section">
+        <div class="steps-container">
+
+            <div class="step">
+                <div class="step-number">1</div>
+                <h4>Enter Your Details</h4>
+                <p>Tell us about your fitness level and preferences</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">2</div>
+                <h4>Choose Your Goal</h4>
+                <p>Select from strength, flexibility, energy, or weight management</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">3</div>
+                <h4>Agents Collaborate</h4>
+                <p>Watch three agents work together to create your plan</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">4</div>
+                <h4>Get Your Plan</h4>
+                <p>Receive a complete workout routine tailored to you</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">5</div>
+                <h4>Save & Track</h4>
+                <p>Save your plans and access them anytime</p>
+            </div>
+      
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section">
+        <h2>Ready to Transform Your Fitness?</h2>
+        <p>Start your personalized workout journey today with our intelligent multi-agent system</p>
+              <button onclick="location.href='page2.html'">get Start Now</button>
+    </section>
+
+</body>
+</html>
